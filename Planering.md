@@ -16,4 +16,4 @@ Finnes i misc-mappen
 En hamburgarmeny med css-transitions och ett litet bildgalleri på mobila startsidan.
 
 ### Bildbehandling
-Beskärningar av bilder och möjligtvis lite lagermaskar med till exempel hue/saturation.
+Beskärningar av bilder och möjligtvis lite lagermaskar med till exempel hue/saturation. Någon av bilderna kanske har inklippta personer med snygg bakgrund.
